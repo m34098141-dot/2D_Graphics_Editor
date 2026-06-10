@@ -1,0 +1,5 @@
+# Ignore executables
+*.exe
+editor
+*.o
+*.obj
